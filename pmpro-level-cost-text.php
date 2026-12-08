@@ -27,7 +27,8 @@ function pclct_cost_format_settings( $settings ) {
 	$custom_fields = array(
 		'pmpro_custom_level_cost_heading' => array(
 			'field_name' => 'pmpro_custom_level_cost_heading',
-			'field_type' => 'heading',
+			'field_type' => 'callback',
+			'callback'   => '__return_false', // Label-only row; 'heading' is not a supported field type.
         	'label' 	 => __('Level Cost Text Settings', "pmpro-level-cost-text"),
 		),
         'pmpro_hide_now' => array(
