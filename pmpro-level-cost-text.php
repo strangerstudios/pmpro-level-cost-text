@@ -292,16 +292,19 @@ add_action("pmpro_save_membership_level", "pclct_pmpro_save_membership_level");
 //update subscription start date based on the discount code used
 function pclct_pmpro_level_cost_text_levels($cost, $level)
 {
-	global $wpdb;
+	global $wpdb, $pclct_default_cost_text;
 	
 	$custom_text = pmpro_getCustomLevelCostText($level->id);
 	if(!empty($custom_text))
 	{
+		// Remember the default cost text so discount code text can still use it for !!default_cost_text!! and !!short_cost_text!!.
+		$pclct_default_cost_text[ $level->id ] = $cost;
 		$cost = pclct_apply_variables($custom_text, $cost, $level);
 		//Removes expiration text when using custom level text
 		add_filter( 'pmpro_levels_expiration_text', 'pclct_remove_expiration_text', 10, 2 );
 	}
 	else{
+		unset( $pclct_default_cost_text[ $level->id ] );
 		$cost = pclct_format_cost($cost);
 	}	
 	
@@ -429,7 +432,7 @@ add_action( 'pmpro_save_discount_code_level', 'pclct_pmpro_save_discount_code_le
 //update level cost text based on the discount code used
 function pclct_pmpro_level_cost_text_code($cost, $level)
 {
-	global $wpdb;
+	global $wpdb, $pclct_default_cost_text;
 	
 	//check if a discount code is being used
 	if ( ! empty( $level->code_id ) ) {
@@ -454,7 +457,9 @@ function pclct_pmpro_level_cost_text_code($cost, $level)
 		{
 			//return $level_cost_text;
 			//$cost = $level_cost_text;
-			$cost = pclct_apply_variables($level_cost_text, $cost, $level);
+			// Use the default cost text, not the level's custom text, for the cost placeholders.
+			$default_cost = isset( $pclct_default_cost_text[ $level->id ] ) ? $pclct_default_cost_text[ $level->id ] : $cost;
+			$cost = pclct_apply_variables($level_cost_text, $default_cost, $level);
 			return $cost;
 		}
 	}
