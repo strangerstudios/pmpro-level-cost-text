@@ -2,95 +2,106 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Custom Level Cost Text Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Custom Level Cost Text Add On 0.4.5\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-01T16:53:07+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T18:07:40+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Custom Level Cost Text Add On 0.4.6\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-level-cost-text\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-level-cost-text.php
+#: pmpro-level-cost-text.php:3
 msgid "Paid Memberships Pro - Custom Level Cost Text Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-level-cost-text.php
+#: pmpro-level-cost-text.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-custom-level-cost-text/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-level-cost-text.php
+#: pmpro-level-cost-text.php:5
 msgid "Modify the default level cost text per level, per discount code, or globally via advanced settings."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-level-cost-text.php
+#: pmpro-level-cost-text.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-level-cost-text.php
+#: pmpro-level-cost-text.php:8
 msgid "https://www.paidmembershipspro.com/"
 msgstr ""
 
 #: pmpro-level-cost-text.php:27
 #: pmpro-level-cost-text.php:31
+#: pmpro-level-cost-text.php:32
 msgid "Level Cost Text Settings"
 msgstr ""
 
 #: pmpro-level-cost-text.php:32
 #: pmpro-level-cost-text.php:36
+#: pmpro-level-cost-text.php:37
 msgid "Remove \"Now\""
 msgstr ""
 
 #: pmpro-level-cost-text.php:33
 #: pmpro-level-cost-text.php:37
+#: pmpro-level-cost-text.php:38
 msgid "Remove the word \"now\" from level cost text."
 msgstr ""
 
 #: pmpro-level-cost-text.php:39
 #: pmpro-level-cost-text.php:43
+#: pmpro-level-cost-text.php:44
 msgid "Use \"Free\""
 msgstr ""
 
 #: pmpro-level-cost-text.php:40
 #: pmpro-level-cost-text.php:44
+#: pmpro-level-cost-text.php:45
 msgid "Use the word \"Free\" instead of $0.00"
 msgstr ""
 
 #: pmpro-level-cost-text.php:46
 #: pmpro-level-cost-text.php:50
+#: pmpro-level-cost-text.php:51
 msgid "Use Slashes"
 msgstr ""
 
 #: pmpro-level-cost-text.php:47
 #: pmpro-level-cost-text.php:51
+#: pmpro-level-cost-text.php:52
 msgid "Use \"/\" instead of \"per\""
 msgstr ""
 
 #: pmpro-level-cost-text.php:53
 #: pmpro-level-cost-text.php:57
+#: pmpro-level-cost-text.php:58
 msgid "Hide Unnecessary Decimals"
 msgstr ""
 
 #: pmpro-level-cost-text.php:54
 #: pmpro-level-cost-text.php:58
+#: pmpro-level-cost-text.php:59
 msgid "Hide unnecessary decimals"
 msgstr ""
 
 #: pmpro-level-cost-text.php:60
 #: pmpro-level-cost-text.php:64
+#: pmpro-level-cost-text.php:65
 msgid "Abbreviate Billing Periods"
 msgstr ""
 
 #: pmpro-level-cost-text.php:61
 #: pmpro-level-cost-text.php:65
+#: pmpro-level-cost-text.php:66
 msgid "Abbreviate \"Month\", \"Week\", and \"Year\" to \"Mo\", \"Wk\", and \"Yr\""
 msgstr ""
 
@@ -102,84 +113,98 @@ msgstr ""
 #: pmpro-level-cost-text.php:96
 #: pmpro-level-cost-text.php:97
 #: pmpro-level-cost-text.php:98
+#: pmpro-level-cost-text.php:99
 msgid "Free"
 msgstr ""
 
 #: pmpro-level-cost-text.php:177
 #: pmpro-level-cost-text.php:206
 #: pmpro-level-cost-text.php:210
+#: pmpro-level-cost-text.php:211
 msgid "Ex: \"The price for membership is $20.00 now and then $10.00 per Year.\""
 msgstr ""
 
 #: pmpro-level-cost-text.php:179
 #: pmpro-level-cost-text.php:208
 #: pmpro-level-cost-text.php:212
+#: pmpro-level-cost-text.php:213
 msgid "Ex: \"$20.00 now and then $10.00 per Year.\""
 msgstr ""
 
 #: pmpro-level-cost-text.php:181
 #: pmpro-level-cost-text.php:210
 #: pmpro-level-cost-text.php:214
+#: pmpro-level-cost-text.php:215
 msgid "The name of the level the user is registering for."
 msgstr ""
 
 #: pmpro-level-cost-text.php:183
 #: pmpro-level-cost-text.php:212
 #: pmpro-level-cost-text.php:216
+#: pmpro-level-cost-text.php:217
 msgid "The description for the level the user is registering for."
 msgstr ""
 
 #: pmpro-level-cost-text.php:185
 #: pmpro-level-cost-text.php:214
 #: pmpro-level-cost-text.php:218
+#: pmpro-level-cost-text.php:219
 msgid "The initial payment for the level the user is registering for."
 msgstr ""
 
 #: pmpro-level-cost-text.php:187
 #: pmpro-level-cost-text.php:216
 #: pmpro-level-cost-text.php:220
+#: pmpro-level-cost-text.php:221
 msgid "How much the user has to pay for a recurring subscription."
 msgstr ""
 
 #: pmpro-level-cost-text.php:189
 #: pmpro-level-cost-text.php:218
 #: pmpro-level-cost-text.php:222
+#: pmpro-level-cost-text.php:223
 msgid "How many cycle periods must pass for one recurring subscription cycle to be complete."
 msgstr ""
 
 #: pmpro-level-cost-text.php:191
 #: pmpro-level-cost-text.php:220
 #: pmpro-level-cost-text.php:224
+#: pmpro-level-cost-text.php:225
 msgid "The unit of time cycle_number uses to measure."
 msgstr ""
 
 #: pmpro-level-cost-text.php:193
 #: pmpro-level-cost-text.php:222
 #: pmpro-level-cost-text.php:226
+#: pmpro-level-cost-text.php:227
 msgid "The total number of recurring billing cycles. 0 is infinite."
 msgstr ""
 
 #: pmpro-level-cost-text.php:195
 #: pmpro-level-cost-text.php:224
 #: pmpro-level-cost-text.php:228
+#: pmpro-level-cost-text.php:229
 msgid "The cost of one recurring payment during the trial period."
 msgstr ""
 
 #: pmpro-level-cost-text.php:197
 #: pmpro-level-cost-text.php:226
 #: pmpro-level-cost-text.php:230
+#: pmpro-level-cost-text.php:231
 msgid "The number of billing cycles that are at the trial price."
 msgstr ""
 
 #: pmpro-level-cost-text.php:199
 #: pmpro-level-cost-text.php:228
 #: pmpro-level-cost-text.php:232
+#: pmpro-level-cost-text.php:233
 msgid "The number expiration periods until the membership expires."
 msgstr ""
 
 #: pmpro-level-cost-text.php:201
 #: pmpro-level-cost-text.php:230
 #: pmpro-level-cost-text.php:234
+#: pmpro-level-cost-text.php:235
 msgid "The unit of time expiration_number is measured in."
 msgstr ""
 
@@ -187,6 +212,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:219
 #: pmpro-level-cost-text.php:248
 #: pmpro-level-cost-text.php:252
+#: pmpro-level-cost-text.php:253
 msgid "Custom Level Cost Text"
 msgstr ""
 
@@ -194,6 +220,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:221
 #: pmpro-level-cost-text.php:250
 #: pmpro-level-cost-text.php:254
+#: pmpro-level-cost-text.php:255
 #, php-format
 msgid "Override the default level cost using the available placeholders or custom text. Make sure the prices in this text match your settings above. You can modify the format of the default text in %s"
 msgstr ""
@@ -210,6 +237,9 @@ msgstr ""
 #: pmpro-level-cost-text.php:254
 #: pmpro-level-cost-text.php:266
 #: pmpro-level-cost-text.php:380
+#: pmpro-level-cost-text.php:255
+#: pmpro-level-cost-text.php:267
+#: pmpro-level-cost-text.php:385
 msgid "Advanced Settings"
 msgstr ""
 
@@ -221,6 +251,8 @@ msgstr ""
 #: pmpro-level-cost-text.php:372
 #: pmpro-level-cost-text.php:263
 #: pmpro-level-cost-text.php:377
+#: pmpro-level-cost-text.php:264
+#: pmpro-level-cost-text.php:382
 msgid "Level Cost Text"
 msgstr ""
 
@@ -232,6 +264,8 @@ msgstr ""
 #: pmpro-level-cost-text.php:375
 #: pmpro-level-cost-text.php:266
 #: pmpro-level-cost-text.php:380
+#: pmpro-level-cost-text.php:267
+#: pmpro-level-cost-text.php:385
 #, php-format
 msgid "Leave blank to use the default text generated by your %s"
 msgstr ""
@@ -244,6 +278,8 @@ msgstr ""
 #: pmpro-level-cost-text.php:381
 #: pmpro-level-cost-text.php:270
 #: pmpro-level-cost-text.php:386
+#: pmpro-level-cost-text.php:271
+#: pmpro-level-cost-text.php:391
 msgid "Placeholder&nbsp;Reference"
 msgstr ""
 
@@ -255,6 +291,8 @@ msgstr ""
 #: pmpro-level-cost-text.php:384
 #: pmpro-level-cost-text.php:273
 #: pmpro-level-cost-text.php:389
+#: pmpro-level-cost-text.php:274
+#: pmpro-level-cost-text.php:394
 msgid "Insert these variables in the level cost text field above."
 msgstr ""
 
@@ -263,6 +301,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:463
 #: pmpro-level-cost-text.php:492
 #: pmpro-level-cost-text.php:507
+#: pmpro-level-cost-text.php:515
 msgid "Go to Level Cost Text Advanced Settings"
 msgstr ""
 
@@ -271,6 +310,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:463
 #: pmpro-level-cost-text.php:492
 #: pmpro-level-cost-text.php:507
+#: pmpro-level-cost-text.php:515
 msgid "Settings"
 msgstr ""
 
@@ -279,6 +319,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:477
 #: pmpro-level-cost-text.php:506
 #: pmpro-level-cost-text.php:521
+#: pmpro-level-cost-text.php:529
 msgid "View Documentation"
 msgstr ""
 
@@ -287,6 +328,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:477
 #: pmpro-level-cost-text.php:506
 #: pmpro-level-cost-text.php:521
+#: pmpro-level-cost-text.php:529
 msgid "Docs"
 msgstr ""
 
@@ -295,6 +337,7 @@ msgstr ""
 #: pmpro-level-cost-text.php:478
 #: pmpro-level-cost-text.php:507
 #: pmpro-level-cost-text.php:522
+#: pmpro-level-cost-text.php:530
 msgid "Visit Customer Support Forum"
 msgstr ""
 
@@ -303,24 +346,28 @@ msgstr ""
 #: pmpro-level-cost-text.php:478
 #: pmpro-level-cost-text.php:507
 #: pmpro-level-cost-text.php:522
+#: pmpro-level-cost-text.php:530
 msgid "Support"
 msgstr ""
 
 #: pmpro-level-cost-text.php:223
 #: pmpro-level-cost-text.php:252
 #: pmpro-level-cost-text.php:256
+#: pmpro-level-cost-text.php:257
 msgid "Custom Level Cost Text Add On Documentation"
 msgstr ""
 
 #: pmpro-level-cost-text.php:223
 #: pmpro-level-cost-text.php:252
 #: pmpro-level-cost-text.php:256
+#: pmpro-level-cost-text.php:257
 msgid "Custom Level Cost Text Add On"
 msgstr ""
 
 #: pmpro-level-cost-text.php:224
 #: pmpro-level-cost-text.php:253
 #: pmpro-level-cost-text.php:257
+#: pmpro-level-cost-text.php:258
 #, php-format
 msgid "Learn more about the %s."
 msgstr ""
