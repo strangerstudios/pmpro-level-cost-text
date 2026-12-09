@@ -298,8 +298,9 @@ function pclct_pmpro_level_cost_text_levels($cost, $level)
 	if(!empty($custom_text))
 	{
 		// Remember the default cost text so discount code text can still use it for !!default_cost_text!! and !!short_cost_text!!.
-		$pclct_default_cost_text[ $level->id ] = $cost;
+		$default_cost = $cost;
 		$cost = pclct_apply_variables($custom_text, $cost, $level);
+		$pclct_default_cost_text[ $level->id ] = array( 'in' => $default_cost, 'out' => $cost );
 		//Removes expiration text when using custom level text
 		add_filter( 'pmpro_levels_expiration_text', 'pclct_remove_expiration_text', 10, 2 );
 	}
@@ -458,7 +459,8 @@ function pclct_pmpro_level_cost_text_code($cost, $level)
 			//return $level_cost_text;
 			//$cost = $level_cost_text;
 			// Use the default cost text, not the level's custom text, for the cost placeholders.
-			$default_cost = isset( $pclct_default_cost_text[ $level->id ] ) ? $pclct_default_cost_text[ $level->id ] : $cost;
+			// Only when $cost is still the custom text we just built, so a stale or rewritten value is never used.
+			$default_cost = ( isset( $pclct_default_cost_text[ $level->id ] ) && $pclct_default_cost_text[ $level->id ]['out'] === $cost ) ? $pclct_default_cost_text[ $level->id ]['in'] : $cost;
 			$cost = pclct_apply_variables($level_cost_text, $default_cost, $level);
 			return $cost;
 		}
